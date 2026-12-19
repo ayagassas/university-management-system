@@ -23,5 +23,5 @@ groupes, salles et emploi du temps avec **MongoDB**, **Node.js / Express** et un
 ## Technologies
 MongoDB · Node.js · Express · HTML / CSS / JavaScript · Chart.js
 
-## Auteur
-Sami Eljouti – EMSI
+## Auteurs
+Aya Gassas – EMSI
