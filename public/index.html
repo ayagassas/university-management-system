@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniManager – Système de gestion académique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a href="#dashboard" class="brand">
+      <svg class="crest" viewBox="0 0 64 72" aria-hidden="true">
+        <path d="M32 2 L60 12 V36 C60 54 47 65 32 70 C17 65 4 54 4 36 V12 Z" fill="#b38b4d"/>
+        <path d="M32 7 L55 15.5 V36 C55 51 44.5 60.5 32 65 C19.5 60.5 9 51 9 36 V15.5 Z" fill="#13294b"/>
+        <path d="M18 26 C24 23 29 23 32 26 C35 23 40 23 46 26 V46 C40 43 35 43 32 46 C29 43 24 43 18 46 Z" fill="#f6f4ef"/>
+        <path d="M32 26 V46" stroke="#13294b" stroke-width="1.5"/>
+        <path d="M24 16 L32 12 L40 16 L32 20 Z" fill="#b38b4d"/>
+      </svg>
+      <div>
+        <strong>UniManager</strong>
+        <small>Gestion académique</small>
+      </div>
+    </a>
+
+    <nav>
+      <p class="nav-title">Pilotage</p>
+      <a href="#dashboard" data-page="dashboard"><i>◈</i> Tableau de bord</a>
+      <a href="#classement" data-page="classement"><i>✦</i> Classement</a>
+      <p class="nav-title">Scolarité</p>
+      <a href="#etudiants" data-page="etudiants"><i>◉</i> Étudiants</a>
+      <a href="#cours" data-page="cours"><i>▤</i> Cours</a>
+      <a href="#enseignants" data-page="enseignants"><i>◆</i> Enseignants</a>
+      <p class="nav-title">Planification</p>
+      <a href="#emploi" data-page="emploi"><i>▦</i> Emploi du temps</a>
+      <a href="#groupes" data-page="groupes"><i>◎</i> Groupes</a>
+      <a href="#salles" data-page="salles"><i>⌂</i> Salles</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <span id="annee">Année universitaire</span>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div>
+        <p class="breadcrumb" id="breadcrumb">UniManager</p>
+        <h1 id="page-title">Tableau de bord</h1>
+      </div>
+      <div class="topbar-date" id="today"></div>
+    </header>
+    <section id="app" class="content">Chargement…</section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="modal-title"></h2>
+        <button class="icon-btn" id="modal-close" aria-label="Fermer">✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
